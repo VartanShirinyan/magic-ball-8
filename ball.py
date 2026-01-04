@@ -15,5 +15,12 @@ print('Привет Мир, я магический шар, и я знаю от�
 name = input('Как тебя зовут? ')
 print(f'Привет, {name}!')
 
-question = input('\nЗадай свой вопрос: ')
-print('Магический шар говорит:', random.choice(answers))
+while True:
+    question = input('\nЗадай свой вопрос: ')
+    print('Магический шар говорит:', random.choice(answers))
+    
+    again = input('\nХочешь задать еще один вопрос? (да/нет): ').lower()
+    if again not in ['да','д' 'yes', 'y']:
+        break
+    
+print('\nВозвращайся если возникнут вопросы!')
